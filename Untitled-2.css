@@ -1,0 +1,45 @@
+/* Estilo general del body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1f0d5e;
+    scroll-behavior: smooth; /* Scroll suave */
+}
+
+/* Títulos principales */
+h2 {
+    color: #2889eb;
+    border-bottom: 2px solid #343a40;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Cada sección tiene espacio alrededor */
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-top: 80px; /* Espacio para que no quede tapado por el navbar */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Ajustes al navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Espacio superior al body para que no quede oculto tras navbar */
+body::before {
+    content: "";
+    display: block;
+    height: 70px; /* Altura igual o mayor a la del navbar */
+}
+
+/* Estilo del título del menú */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
